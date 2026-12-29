@@ -33,7 +33,7 @@ Open the site, click a demo job (Northwind, Lumen or Atlas), add any CV text, pr
 | Crustdata live adapter | Written against the MCP tool schemas and tested with a **mocked** API. Request and response shapes are assumptions: verify against a real response first (see "Going live"). |
 | Claude copilot, Claude ad parsing | Written, never run against the real API. Works without a key through a rule-based fallback. |
 | Gmail | The classifier works on pasted emails. Real Gmail OAuth (read-only) is phase 2. |
-| Supabase | Schema included. The MVP keeps the board and CV in the browser (localStorage). Wiring auth and storage is phase 2. |
+| Supabase | Schema included (the client library is added in phase 2). The MVP keeps the board and CV in the browser (localStorage). Wiring auth and storage is phase 2. |
 
 ## Credentials: what I need from you, and when
 
