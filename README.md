@@ -4,6 +4,12 @@ Know the company before you apply. Paste a job ad and ReadyHire checks the compa
 
 Status: **MVP, runs in demo mode with no keys.** Live Crustdata, Claude and Gmail need your credentials (see below).
 
+## Demo
+
+[Watch the 66 second walkthrough](docs/media/ReadyHire-how-it-works.mp4): requirements, setup after download, credentials and a sample check (captions only).
+
+![Result screen](docs/media/result-screen.png)
+
 ## Run it in 3 minutes
 
 Needs Node 22.6 or newer.
